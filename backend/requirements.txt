@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+scikit-learn
+pypdf
+python-multipart
+python-dotenv
+# AI upgrades (optional, the app falls back gracefully without them):
+sentence-transformers
+# anthropic  (only if you use ANTHROPIC_API_KEY)
