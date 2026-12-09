@@ -9,6 +9,7 @@ button,input{font:inherit;color:inherit}
 .bar{display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px);position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 .logo{display:flex;gap:8px;align-items:center;font-weight:800;font-size:1.3rem;color:var(--primary)}
 .ghost,.btn,.pill{border:1px solid var(--border);background:var(--card);border-radius:10px;padding:7px 14px;cursor:pointer;transition:.18s}
+.apply-link{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .ghost:hover,.pill:hover{border-color:var(--primary)}
 .btn{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;display:inline-block}
 [data-theme=dark] .btn{color:#0B1020}.btn:hover{background:var(--primary-h)}

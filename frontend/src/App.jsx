@@ -67,6 +67,11 @@ export default function App() {
   const toggleSave = id => setSaved(s => (s.includes(id) ? s.filter(x => x !== id) : [...s, id]))
   const shown = onlySaved ? jobs.filter(j => saved.includes(j.id)) : jobs
   const pick = fl => fl && setFile(fl)
+  const applyUrl = open?.url && /^https?:\/\//i.test(open.url)
+    ? open.url
+    : open
+      ? `https://www.google.com/search?q=${encodeURIComponent(`${open.title} ${open.company} jobs`)}`
+      : null
 
   return (
     <>
@@ -165,7 +170,9 @@ export default function App() {
             )}
             <div className="row">
               <button className="btn" onClick={() => toggleSave(open.id)}>{saved.includes(open.id) ? 'Saved' : 'Save job'}</button>
-              <button className="ghost">Apply</button>
+              <a className="ghost apply-link" href={applyUrl} target="_blank" rel="noopener noreferrer">
+                {open.url && /^https?:\/\//i.test(open.url) ? 'Apply' : 'Find application'}
+              </a>
             </div>
           </>
         )}
